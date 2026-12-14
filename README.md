@@ -15,6 +15,13 @@ An interactive, formula-driven financial planning model for a fictional Brazilia
 | Scenario Analysis | Conservative, base, and optimistic revenue and EBITDA |
 | README | In-workbook instructions and scope |
 
+## Executive Dashboard Preview
+
+![FP&A Executive Dashboard](fpa_executive_dashboard_preview.png)
+
+The dashboard presents full-year revenue budget and forecast, year-to-date actual revenue, EBITDA performance, and monthly revenue trends using synthetic financial data.
+ Copiar texto
+
 ## How to use
 
 1. Download `fpa_budget_forecast_variance.xlsx` and open it in Microsoft Excel.
